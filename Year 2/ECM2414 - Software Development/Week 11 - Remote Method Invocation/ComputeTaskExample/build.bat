@@ -1,0 +1,1 @@
+javac -d bin src/compute/*.java src/server/*.java src/client/*.java
